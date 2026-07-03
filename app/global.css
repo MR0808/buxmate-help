@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "fumadocs-ui/css/neutral.css";
+@import "fumadocs-ui/css/preset.css";
+
+html {
+  scrollbar-gutter: stable;
+}
+
+/* Help doc images */
+.prose img {
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-fd-border);
+  margin-block: 1.25rem;
+}
