@@ -44,6 +44,10 @@ export function createSiteMetadata(): Metadata {
     },
     description: SITE_DESCRIPTION,
     keywords: [...SITE_KEYWORDS],
+    applicationName: "Buxmate",
+    appleWebApp: {
+      title: "Buxmate",
+    },
     alternates: { canonical: siteUrl },
     robots: { index: true, follow: true },
     openGraph: {
